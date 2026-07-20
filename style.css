@@ -1,0 +1,14 @@
+.container-fluid{
+    box-sizing: border-box;
+    border: none; 
+
+}
+
+.header {
+    box-sizing: border-box;
+}
+
+.header-col {
+    box-sizing: border-box;
+
+}
