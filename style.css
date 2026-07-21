@@ -13,3 +13,27 @@
 
 }
 
+.g-3 {
+    width: 600px;
+
+}
+
+.search-input {
+    width: 500px;
+}
+
+.body-row {
+    box-sizing: border-box;
+
+}
+
+.body-col {
+    box-sizing: border-box;
+    border: 1px solid grey;
+    width: 80%;
+    height: 798px;
+    position: relative;
+    left: 20%;
+    top: 70px;
+
+}
