@@ -31,7 +31,12 @@
     width: 500px;
 }
 
+.pro-pic {
+    position: relative;
+    bottom: 450px;
+    left: 50px;
 
+}
 
 .body-row {
     box-sizing: border-box;
