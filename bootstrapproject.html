@@ -16,35 +16,71 @@
                 <div class="sidebar-row d-flex flex-row">
 
 
-                <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvasSidebar" role="button" aria-controls="sidebar">=
-                
+                <button class="btn btn-primary d-sm-none mb-3" 
+                type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-targets="#responsiveSidebar"
+                    aria-controls="responsiveSidebar">
+                <i class="main-list"></i> =
+                </button>
+
+        <div class="offcanvas-sm offcanvas-start"
+        tabindex="1"
+        id="responsiveSideBar"
+        aria-labelledby="responsiveSidebarLabel">
+            
+        <div class="offcanvas-header border-bottom">
+            <h5 class="offcanvas-title" id="responsiveSidebarLabel">Navigation</h5>
+
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#responsiveSidebar" aria-label="Close"></button>
+
+        </div>
+    
+        <div class="offcanvas-body p-0">
+            <div class="main-list list-group list-group-flush">
+                <a href="/dashboard" class="list-group-item list-group-item-action active" aria-current="true">
+                 <i class="bi bi-speedometer2"></i> = 
+                </a>
+                <a href="/inbox" class="list-group-item list-group-item-action">
+                    <i class="bi bi-folder"></i> Inbox
+
+                </a>
+                <a href="/unread" class="list-group-item list-group-item-action">
+                    <i class="unread"></i> Unread
+
+                </a>
+                <a href="/important" class="list-group-item list-group-item-action">
+                    <i class="important"></i>*  Important
+
+                </a>
+                <a href="/spam" class="list-group-item list-group-item-action">
+                    <i class="spam"></i> Spam
+
+                </a>
+                <a href="trash" class="list-group-item list-group-item-action">
+                    <i class="trash"></i> Trash
                 </a>
 
-                <div class="offcanvas-body">
-                    <div class="main-menu-items">
-                        <a href="#" class="menu-item-list menu-item-list-action active" aria-current="true">
-                            Inbox
-                        </a>
-                        <a href="#" class="menu-item-list menu-item-list-action">
-                            Unread
-                        </a>
-                        <a href="#" class="menu-item-list menu-item-list-action">
-                            *  Important
-                        </a>
-                        <a href="#" class="menu-item-list menu-item-list-action">
-                            Spam
+                <div class="second-list list-group list-group-flush">
+                    <a href="/sent" class="list-group-item list-group-item-action">
+                        <i class="sent"></i> Sent
 
-                        </a>
+                    </a>
 
-                        <a href="#" class="menu-item-list menu-item-list-aciton">
-                            Trash
+                    <a href="/draft" class="list-group-item list-group-item-action">
+                        <i class="draft"></i> Draft 
 
-                        </a>
+                    </a> 
 
-                    </div>
-                    </div>
+
+
+                </div> 
+
+
+            </div>
         </div>
-                </div>
+    </div>
+
 </div>
 
             <div class="header-row d-flex flex-row">
