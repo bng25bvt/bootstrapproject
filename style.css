@@ -46,8 +46,26 @@
 
 }
 
+
+
+
+
+.sidebar-row{
+    position: relative;
+    top: 10px;
+}
+
+.second-list {
+    position: relative;
+    top: 50px;
+
+}
+
+
 .body-row {
     box-sizing: border-box;
+    position: relative;
+    bottom: 1170px;
 
 }
 
@@ -55,18 +73,11 @@
     box-sizing: border-box;
     border: 1px solid grey;
     width: 80%;
-    height: 798px;
+    height: 30px;
     position: relative;
     left: 20%;
-    top: 70px;
+
 
 }
-
-.sidebar-row{
-    position: relative;
-    top: 10px;
-
-}
-
 
 
