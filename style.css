@@ -64,8 +64,11 @@
 
 .body-row {
     box-sizing: border-box;
+    
+    width: 90%;
     position: relative;
     bottom: 1170px;
+    left: 199px;
 
 }
 
