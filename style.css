@@ -11,13 +11,11 @@
 
 .header-col {
     box-sizing: border-box;
-
 }
 
 .header-row {
     box-sizing: border-box;
     position: relative;
-    bottom: 300px;
     left: 40px;
 
 }
@@ -67,7 +65,6 @@
     
     width: 90%;
     position: relative;
-    bottom: 1170px;
     left: 199px;
 
 }
