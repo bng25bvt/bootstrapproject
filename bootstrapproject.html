@@ -1,20 +1,34 @@
+<!-- Doc Header -->
+
 <!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         
+<!-- title --> 
+
         <title>bootstrapproject</title>
+
+<!-- Link to Bootstrap & CSS -->
 
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
         <link rel="stylesheet" href="style.css">
     </head>
     <body>
 
+        <!-- Email webpage header -->
+
         <div class="container-fluid">
+
+            <!-- Side bar menu that expands when interacted on mobile devices and stays expanded on other resolutions -->
+            <!-- = is a placeholder for the actual nav icon -->
             <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvas">
             =
             </a>
+
+                <!-- I decided to include the logo in the sided bar off canvas menu -->
+
         <div class="offcanvas-sm offcanvas-start offcanvas-row d-flex" tabindex="-1" id="offcanvas" aria-labelledby="offcanvasLabel">
             <div class="offcanvas-header">
                 <h5 class="offcanvas-title" id="offcanvasLabel">Cool Brand</h5>
@@ -26,24 +40,49 @@
         
         
         
-            
+        
+            <!--  These are the menu selections like typical email services have -->
                 
             <div class="offcanvas-body">
                 <ul class="navbar-nav">
+                    
+               <!-- Inbox folder -->     
                     <li class="nav-item">
+
                    <a class="nav-link active" aria-current="page" href="#">Inbox</a>
+
+                            </li>
+
+
+                            <!-- Unread folder -->
+
                     <li class="nav-item">
                         <a class="nav-link" href="#">Unread</a>
                     </li>
+
+                    <!-- Important folder -->
+
+
                     <li class="nav-item">
                         <a class="nav-link" href="#">*Important</a>
                     </li>
+
+                    <!-- folder for Spam -->
+
+
                     <li class="nav-item">
                     <a class="nav-link" href="#">Spam</a>
                 </li>
+
+
+                <!-- Folder for the Trash -->
+
                     <li class="nav-item">
                         <a class="nav-link" href="#">Trash</a>
                     </li>
+
+
+                    <!-- some space between for the second section, Draft amd Sent folders -->
 
                     <li class="nav-item">
                         <a class="nav-link" href="#"><br> <br> <br> Draft</a>
@@ -58,10 +97,12 @@
                
 </div>
             
+
+
+        <!-- Page Header Navbar -->  
                 
                     <div class="container-fluid">
                 <nav class="navbar d-flex align-content-start align-content-sm-start align-content-md-start align-content-xl-start">
-                    <a class="navbar-brand">Cool Brand</a>
                     <div class="center-row navbar-search search-center d-flex mx-auto">
                     <form class="d-flex" role="search">
                         <input class="form-control mx-auto" type="search" placeholder="Search" aria-label="Search"/>
