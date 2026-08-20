@@ -163,26 +163,54 @@
                    <!-- accordion-header used as Email Subject preview of messages -->
 
 
-                        <div class="accordion accordion-flush d-block col-10 col-sm-10 col-md-10 col-lg-10 col-xl-10 float-start float-sm-start float-md-end float-lg-end float-xl-end align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="accordionFlush">
-                            <div class="accordion-item">
+                        <ul class="nav nav-tabs d-block col-10 col-sm-10 col-md-10 col-lg-10 col-xl-10 float-start float-sm-start float-md-end float-lg-end float-xl-end align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="accordionFlush">
+                            <li class="nav-item">
 
                                 <!-- Back to School Sale! subject message  -->
 
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
-                                        Back to School Sale!
-                                    </button>
+                                <h2 class="nav-header">
+                                    <a class="nav-link active" data-bs-toggle="tab" href="#sale">Back to School Sale!</a>    
+                                    
                                 </h2>
 
+                                    </li>
+
+                       
+                       
+                       
+                       
+                                <li class="nav-item">
+                                <h2 class="nav-header">
+                                    <a class="nav-link" data-bs-toggle="tab" href="#statement">New Bank Statement</a> 
+                                        
+                                    </button>  
+                                </h2>
+
+                                    </li>
+
+
+
+                                     <li class="nav-item">
+                                                <h2 class="nav-header">
+                                                    <a class="nav-link" data-bs-toggle="tab" href="#friend">Catch up</a>
+                                                    </button> 
+                                                </h2>
+
+                                                    </li>
+
+
+
+
+                            </ul>
                                 <!-- This is the top section of an email with the subject, name, contact email, & Unsubscribe option -->
 
+                                <div class="tab-content">
                                 
-                                <div id="flush-collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionFlush">
-                                    <div class="accordion-body-one accordion-body-item1">
+                                    <div class="tab-pane container active" id="sale">
                                        &emsp; Back to School Sale! <br> Cool Brand &emsp; sales-promotion@coolbrand.com 
 
                                     </div>
-                                    <div class="accordion-body-one accordion-body-item2 float-end float-sm-end float-md-end float-lg-end float-xl-end">
+                                    <div class="tab-pane container active float-end float-sm-end float-md-end float-lg-end float-xl-end" id="sale">
                                         <div class="form-check">
                                             <input class="form-check-input" type="checkbox" value="" id="Unsubscribe">
                                             <label class="form-check-label" for="Unsubscribe">
@@ -192,7 +220,7 @@
                                        </div>
                                     </div>
                                        
-                                    <div class="accordion-body-one accordion-body-item3">
+                                    <div class="tab-pane container active" id="sale">
                                        <br> <br>  <strong>Cool <br> Brand <br></strong> <br> 
                                                
                                        </div>
@@ -200,15 +228,15 @@
                                         <!--  This is BG-Text message, "Class stand up.  Save Big! 
                                           the stylized message for the mix of ads.  -->
                                        
-                                       <div class="accordion-body-one accordion-body-item4 text-center text-bg-dark p-5">
+                                       <div class="tab=pane container active text-center text-bg-dark p-5" id="sale">
                                                     <strong>Class stand up.  Save big!</strong>
-                                                   </div>
                                                    
+                                                   </div>
                                                    <!--This is the main ad which is a big model picture
                                                     to rep the school/younger demographic  -->
 
 
-                                                    <div class="accordion-body-one accordion-body-item5 text-center">
+                                                    <div class="tab-pane container active text-center" id="sale">
                                                         <img src="mainad.png" class="img-fluid w-50 " alt="main">
                                                       
                                                     
@@ -223,7 +251,7 @@
                             
                                                                      
             
-                                                                    <div class="accordion-body-one accordion-body-item6 text-center">
+                                                                    <div class="tab-pane container-active text-center" id="sale">
                                                                          <h1 class="display-2"><p><a class="link-danger link-offset-2 opacity050-hover" href="#"> <br> <strong>30% - 50% OFF </strong></h1></a> <br>
 
 
@@ -237,7 +265,7 @@
                                                         I had to makeshift for the smaller ones to just be one by one vertically than
                                                         a side by side section -->           
                                                        
-                                                       <div class="accordion-body-one accordion-body-item7 text-end">
+                                                       <div class="tab-pane container active text-end" id="sale">
                                                             <img src="listedad.png" class="img-fluid float-start" alt="listed"></img>
                                                                 </div>
 
@@ -251,7 +279,7 @@
                                                             
                                                            
 
-                                                           <div class="accordion-body-one accordion-body-item8 justify-content-end justify-content-sm-end justify-content-md-end justify-content-lg-end justify-content-xl-end">
+                                                           <div class="tab-pane container active justify-content-end justify-content-sm-end justify-content-md-end justify-content-lg-end justify-content-xl-end" id="sale">
                                                                 
                                                                     <p><a class="link-opacity050-hover" href="#"> <br> <br> <br> <br> <br> <strong>Shop Now</strong></a></p>
                                                                   
@@ -260,156 +288,78 @@
                                     <!--This is the second and last item, which is a duffle bag in frame
                                     for $29.55  -->
 
-                                                                    <div class="accordion-body-one accordion-body-item9 justify-content-center justify-content-sm-center justify-content-md-center justify-content-lg-end justify-content-xl-end align-content-center align-content-sm-center align-content-md-center align-content-lg-end align-content-xl-end">
-                                                                    <strong><br> <br> <br> <br> <br> <br> Z Duffle <br> $29.55 </strong>
-                                                                    
+                                                                    <div class="tab-pane container active justify-content-center justify-content-sm-center justify-content-md-center justify-content-lg-end justify-content-xl-end align-content-center align-content-sm-center align-content-md-center align-content-lg-end align-content-xl-end" id="sale">
+                                                                    <strong><br> <br>  Z Duffle <br> $29.55 </strong>
+                                                                   
+                                                                </div>
                                         <!--This is the typical closer to an email, where the company leaves 
                                         widgets/contact info/addresses.  This is the retail companies brand -
                                         Cool Brand and it's made up address.    -->
 
-                                                                    </div>
-                                                                    <div class="accordion-body-one accordion-body-item10 text-center justify-content-center justify-content-sm-center justify-content-md-center justify-content-lg-center justify-content-xl-end align-content-end align-content-sm-end align-content-md-center align-content-lg-center align-content-xl-end">
+                                                                    
+                                                                    <div class="tab-pane container active text-center justify-content-center justify-content-sm-center justify-content-md-center justify-content-lg-center justify-content-xl-end align-content-end align-content-sm-end align-content-md-center align-content-lg-center align-content-xl-end" id="sale">
                                                                             <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> <br> Cool Brand <br> 9045 Solace Dr. Springfield, CA 96043
 
                                                                     </div>
 
                                                             
 
-                                                            
+                                             </div>               
                             <!--This is a mock sample of typical bank statements we get
-                            So, the preview to a Bank Statement - New Bank Statement -->
+                            So, the preview to a Bank Statement - New Bank Statement 
                                             
-                            <div class="accordion-item">
-                                <h2 class="accordion-header">
-                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
-                                        New Bank Statement
-                                    </button>  
-                                </h2>
+                            
 
-                                <!--This is just the top portion of an email again,
+                                This is just the top portion of an email again,
                                 The subject, sender name, and email contact  -->
 
-
-                                <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlush">
-                                    <div class="accordion-body-two accordion-body-item1 text-start">
+                                <div class="tab-content">
+                               
+                                    <div class="tab-pane container active text-start align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="statement">
                                         &emsp; New Bank Statement <br> New Bank &ensp; noreply@newbank.com
 
                                     </div>
 
-                                    <!--This is just a placeholder as a makeshift logo for the bank -->
+                                    This is just a placeholder as a makeshift logo for the bank 
 
-                                    <div class="accordion-body-two accordion-body-item2 text-start">
+                                    <div class="tab-pane container active text-start" id="statement">
                                         <br> <br> New Bank 
                                     </div>
 
 
-                                    <!--This is just a minimal text message of the statement being made for the month
-                                    with a 0 balance, a relief of any actions or payment needed to be taken  -->
+                                    This is just a minimal text message of the statement being made for the month
+                                    with a 0 balance, a relief of any actions or payment needed to be taken  
 
-                                    <div class="accordion-body-two accoridon-body-item3 text-center">
+                                    <div class="tab-pane container active text-center" id="statement">
                                         <br> <br> Brandon Ng, <br> <br> Your bank statement for July is ready.  Balance of $0.00.  No payment is needed at this time.
 
 
                                     </div>
 
-                                </div>
-
-
-                                                
+                                
                                             </div>
-
 
                                 <!--This is just a mock sample as if a friend was reaching out
-                                Subject is "Catch up"  -->
+                                Subject is "Catch up"  
+                                          
 
-                                            <div class="accordion-item">
-                                                <h2 class="accordion-header">
-                                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
-                                                        Catch up
-                                                    </button> 
-                                                </h2>
-
-                                                <!--This is again, the last top portion of an email
+                                                This is again, the last top portion of an email
                                                 with the subject, sender, and contact email  -->
 
-                                        <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlush">
-                                            <div class="accordion-body-three accordion-body-item1">
-                                                &emsp; Catch up <br> Friend git &emsp; &ensp; friend@gmail.com
+                                                <div class="tab-content">
+                                        
+                                            <div class="tab-pane container active align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="friend">
+                                                &emsp; Catch up <br> Friend &emsp; &ensp; friend@gmail.com
+                                            
+                                                
+                                            
                                             </div>
-                                            <div class="accordion-body-three accordion-body-item2 text-start">
+                                            <div class="tab-pane container active text-start" id="friend">
                                                 <br> <br> Yooooo, it's crazy!!
                                             </div>
 
-
-                                        </div>
-
-
-                                    </div>
-
-
-                    </div>
-                                                                    
-                                                                
-                                                       
-                                                        
-                                                   
-
-                                                
-                                            
-                                        
-                                  
-                                  
-                                  
-                                  
-                                  
-                                  
-                                  
-                                  
-                                                                </div>
-                                </div>
-
-
-
-                            </div>
-                        
-
-
-
-
-                        </div>
-
-
-                           
-
-
-                                            </div>
-                                        </div>
-
-                                    </div>
-                                </div>
-
-
-
-
-
-
-                            </div>
-
-
-
-
-
-
-                        
-
-
-
-
-
-
-
-
-                    </div>
+                                
+                                      </div>
 
 
 
