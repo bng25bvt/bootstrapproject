@@ -23,11 +23,11 @@
 
             <!-- Side bar menu that expands when interacted on mobile devices and stays expanded on other resolutions -->
             <!-- = is a placeholder for the actual nav icon -->
-            <a class="btn btn-primary" data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvas">
+            <a class="btn btn-primary" data-bs-toggle="offcanvas" data-bs-target="offcanvasResponsive" href="#offcanvas" role="button" aria-controls="offcanvas">
             =
             </a>
 
-                <!-- I decided to include the logo in the sided bar off canvas menu -->
+                <!-- the logo in the sided bar off canvas menu -->
 
         <div class="offcanvas-sm offcanvas-start offcanvas-row d-flex" tabindex="-1" id="offcanvas" aria-labelledby="offcanvasLabel">
             <div class="offcanvas-header">
@@ -328,8 +328,10 @@
                                
                                     <div class="tab-pane container active text-start align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="statement">
                                         &emsp; New Bank Statement <br> New Bank &ensp; noreply@newbank.com
-                                        <div class="formRow d-flex float-start float-sm-start float-md-start float-lg-end float-xl-end">
-                                        <div class="form check">
+                                      
+                                      
+                                        
+                                        <div class="form check d-flex float-start float-sm-start float-md-end float-lg-end float-xl-end">
                                             <input class="form-check-input" type="checkbox" value="" id="unsubscribe">
                                             <label class="form-check-label" for="unsubscribe"><p><a href="#" class="link-underline-primary">Unsubscribe</a></p></label>
 
@@ -373,17 +375,19 @@
 
                                                 This is again, the last top portion of an email
                                                 with the subject, sender, and contact email  -->
-
+                                                    <div class="container-fluid">
                                                 <div class="tab-content">
                                         
-                                            <div class="tab-pane container active align-content-start align-content-sm-start align-content-md-start align-content-lg-start align-content-xl-start" id="friend">
+                                            <div class="tab-pane container active d-flex text-start align-content-end align-content-sm-end align-content-md-end align-content-lg-end align-content-xl-end" id="friend">
                                                 &emsp; Catch up <br> Friend &emsp; &ensp; friend@gmail.com
                                             
-                                            <div class="formRow d-flex float-start float-sm-start float-md-start float-lg-end float-xl-end">
-                                                <div class="form-check d-flex text-end">
-                                                <input class="form-check-input" type="checkbox" value="" id="casual">
-                                                <label class="form-check-label" for="casual">
-                                                   <p><a href="#" class="link-underline-primary"> Unsubscribe </a></p> 
+                                            </div>
+
+                                            <div class="container-fluid">
+                                                <div class="form-check d-flex float-start float-sm-start float-md-end float-lg-end float-xl-end">
+                                                <input class="form-check-input" type="checkbox" value="" id="Unsubscribe">
+                                                <label class="form-check-label" for="Unsubscribe">
+                                                   <p><a href="#" class="link-underline-primary">Unsubscribe </a></p> 
                                                 </label>
 
 
@@ -396,15 +400,19 @@
                                                 <br> <br> Yooooo, it's crazy!!
                                             </div>
 
-                                       <div class="container-fluid">
-                        <div class="z-1 position-absolute"><span><button type="button" class="btn btn-info">Reply</button></span></div>
-                                    </div>
+                                      
                                      
 
 
                                       </div>
+                                    
+                                    </div>
 
-                         </div> 
+                     <div class="container-fluid">
+                        <div class="z-1 position-absolute"><span><button type="button" class="btn btn-info">Reply</button></span></div>
+                                    </div>
+                     
+                                </div> 
 
 
           
